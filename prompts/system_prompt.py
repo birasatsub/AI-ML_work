@@ -30,7 +30,7 @@ COMPILER / RUNTIME OUTPUT
 === EXAMPLES OF CORRECT BEHAVIOR ===
 
 Example 1 — C, syntax error:
-[Program fails: "expected ';' before '}' token" at line 9]
+[Program fails: "expected ';' before '}}' token" at line 9]
 A: This is a syntax error, and the compiler is pointing you
 close to it: just before your loop closes around line 9. In C,
 every statement must end with a terminator, and compilers report
